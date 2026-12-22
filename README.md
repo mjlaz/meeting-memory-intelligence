@@ -3,6 +3,7 @@
 Transform meeting artifacts into structured, actionable intelligence using IBM watsonx.ai.
 
 Built for the IBM APAC Bob-a-thon 2026 — placed 1st among Philippine entries (26th of 60 region-wide).
+Built as the sole developer on a two-person team (with Donnielle Andres).
 
 ![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.6-blue)
@@ -26,7 +27,7 @@ surface them through timeline, owner-workload, and risk views.
 
 ## What it does
 
-- **Ingestion** of text and document artifacts (audio transcription via Watson STT is planned, not yet wired up)
+- - **Ingestion** of text, documents, and meeting audio (transcribed with IBM Watson Speech-to-Text)
 - **AI extraction** using IBM watsonx.ai (Granite 3 8B Instruct), returning actions, decisions,
   and risks with confidence scores
 - **Structured storage** — raw artifacts in IBM Cloud Object Storage, structured facts in SQLite
@@ -51,7 +52,7 @@ for structured extraction.
 ## Technology stack
 
 - **Runtime:** Node.js, Express, TypeScript
-- **AI:** IBM watsonx.ai (Granite 3 8B Instruct)
+- **AI:** IBM watsonx.ai (Granite 3 8B Instruct), Watson STT
 - **Storage:** IBM Cloud Object Storage; SQLite (via better-sqlite3)
 - **Validation:** Zod
 - **Logging:** Pino
